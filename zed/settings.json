@@ -17,6 +17,24 @@
   "edit_predictions": {
     "provider": "copilot"
   },
+  "ssh_connections": [
+    {
+      "host": "magenta",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/pierre/homelab"
+          ]
+        },
+        {
+          "paths": [
+            "/home/pierre/wiki-bot"
+          ]
+        }
+      ]
+    }
+  ],
   "cli_default_open_behavior": "existing_window",
 
   // Keep git worktrees (Claude Code + Zed) out of the file finder,
