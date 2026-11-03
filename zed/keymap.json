@@ -14,6 +14,7 @@
       "space f": "file_finder::Toggle", // same menu as cmd-p
 
       "space s": "workspace::Save",
+      "space e": "editor::Format", // format the current file
       "shift-u": "vim::Redo", // nnoremap U <C-r>
       "space b": "pane::GoBack", // <C-o>
 
