@@ -7,9 +7,12 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "diff_view_style": "split",
+  "diff_view_style": "unified",
   "project_panel": {
-    "dock": "right"
+    "dock": "right",
+    // Git worktrees (.claude/worktrees, gitignored) stay out of the main
+    // checkout's panel; search skips gitignored files by default.
+    "hide_gitignore": true
   },
   "outline_panel": {
     "dock": "right"
@@ -37,9 +40,11 @@
   ],
   "cli_default_open_behavior": "existing_window",
 
-  // Keep git worktrees (Claude Code + Zed) out of the file finder,
-  // project search and project panel of the main checkout.
   // NOTE: this REPLACES Zed's default list, so the defaults are repeated here.
+  // Git worktrees (.claude/worktrees) are NOT excluded: an excluded folder
+  // counts as part of the main checkout's project, so opening a worktree
+  // (zed <worktree>) would land in the main checkout instead of its own
+  // project. They are gitignored, which keeps them out of search.
   "file_scan_exclusions": [
     "**/.git",
     "**/.svn",
@@ -52,7 +57,6 @@
     "**/Thumbs.db",
     "**/.classpath",
     "**/.settings",
-    "**/.claude/worktrees",
     "**/.venv",
     "**/__pycache__",
     "**/.pytest_cache",
@@ -73,7 +77,8 @@
   },
   "agent": {
     "threads_sidebar": {
-      "position": "left"
+      "position": "left",
+      "auto_open": false
     },
     "dock": "left",
     "single_file_review": true,

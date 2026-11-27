@@ -29,3 +29,8 @@ save_to_clipboard = true
 [[mouse.bindings]]
 mouse = "Middle"
 action = "Paste"
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"
