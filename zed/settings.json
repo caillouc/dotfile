@@ -10,9 +10,6 @@
   "diff_view_style": "unified",
   "project_panel": {
     "dock": "right",
-    // Git worktrees (.claude/worktrees, gitignored) stay out of the main
-    // checkout's panel; search skips gitignored files by default.
-    "hide_gitignore": true
   },
   "outline_panel": {
     "dock": "right"
@@ -28,6 +25,11 @@
         {
           "paths": [
             "/home/pierre/homelab"
+          ]
+        },
+        {
+          "paths": [
+            "/home/pierre/mariage-site"
           ]
         },
         {
@@ -84,7 +86,8 @@
     "single_file_review": true,
     "favorite_models": [],
     "model_parameters": [],
-    "expand_terminal_card": false
+    "expand_terminal_card": false,
+    "button": false
   },
   "vim": {
     "use_system_clipboard": "never"
@@ -98,25 +101,6 @@
     "trust_all_worktrees": true
   },
   "vim_mode": true,
-  "agent_servers": {
-    "github-copilot-cli": {
-      "type": "registry"
-    },
-    "claude-acp": {
-      "favorite_config_option_values": {
-        "model": [
-          "opus[1m]"
-        ]
-      },
-      "default_config_options": {
-        "fast": false,
-        "effort": "high",
-        "mode": "auto",
-        "model": "opus[1m]"
-      },
-      "type": "registry"
-    }
-  },
   "base_keymap": "Zed",
   "ui_font_size": 16,
   "buffer_font_size": 15,
